@@ -24,7 +24,7 @@ public class UsuarioController {
         return service.listar();
     }
 
-    @GetMapping
+    @GetMapping("/ola")
     public String ola(){
         return "ola";
     }
