@@ -23,5 +23,10 @@ public class UsuarioController {
     public List<Usuario> listar() {
         return service.listar();
     }
+
+    @GetMapping
+    public String ola(){
+        return "ola";
+    }
 }
 
